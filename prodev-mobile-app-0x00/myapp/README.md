@@ -1,3 +1,26 @@
+# First Mobile App with Expo
+
+## Scaffolding Steps
+1. Ran `npx create-expo-app@latest prodev-mobile-app-0x00`.
+2. Selected the Expo Router template.
+3. Modified `app/(tabs)/index.tsx` by changing **Welcome!** to **First App Created**.
+4. Tested the app using Expo Go.
+
+## Observations After Running `npm run reset-project`
+- The script asked: *"Do you want to move existing files to /app-example instead of deleting them?"*
+- Selected **Y**.
+- Existing files were moved to a new directory named `app-example/`.
+- Confirmed the files exist in:
+  - `app-example/app/(tabs)/index.tsx`
+  - `app-example/constants/Colors.tsx`
+- The main project was reset to its initial state.
+
+
+
+
+
+
+
 # Welcome to your Expo app 👋
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
